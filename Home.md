@@ -1,4 +1,4 @@
-Welcome to the solr-adf wiki!
+Script for create table in MySQL
 
 CREATE TABLE `adf_solr`.`articles` (
   `id` INT NOT NULL AUTO_INCREMENT,
